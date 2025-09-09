@@ -1,0 +1,893 @@
+/**Master version of this sheet is now on GitHub!**/
+
+/* GLOBAL COLORS*/
+
+:root{
+    --risd-blue: #2454FF;
+    --dark-blue: #0011d1;
+    --off-white: #F5F5F3;
+    --light-gray: #E0E0DD;
+    --mid-gray: #B6B6B6;
+    --purple: #BE53F7;
+    --orange: #FF6C2F;
+    --green: #00A95C;
+    --gold: #B97000;
+    --pink: #E44C9A;
+}
+
+
+/*---RISD FONTS----*/
+
+@font-face {
+    font-family: "RISD Sans";
+    font-style: normal;
+    font-weight: 100;
+    font-display: fallback;
+    src: url('http://www.risd.edu/themes/custom/risd_base_theme/dist/fonts/RISD_Sans_Variable.woff2') format("woff2-variations");
+    src: url('http://www.risd.edu/themes/custom/risd_base_theme/dist/fonts/RISD_Sans-Regular.woff2') format("woff2");
+}
+
+@font-face {
+    font-family: "RISD Sans";
+    font-style: bold;
+    font-weight: 400;
+    font-display: fallback;
+    src: url('http://www.risd.edu/themes/custom/risd_base_theme/dist/fonts/RISD_Sans-Bold.woff2') format("woff2");
+}
+
+@font-face {
+    font-family: "RISD Sans";
+    font-style: italic;
+    font-display: fallback;
+    src: url('http://www.risd.edu/themes/custom/risd_base_theme/dist/fonts/RISD_Sans-Regular_Italic.woff2') format("woff2");
+}
+
+@font-face {
+    font-family: "RISD Serif Complete";
+    font-style: normal;
+    font-weight: 100;
+    font-display: fallback;
+    src: url('http://www.risd.edu/themes/custom/risd_base_theme/dist/fonts/RISD_Serif_Complete_Variable.woff2') format("woff2-variations");
+    src: url('http://www.risd.edu/themes/custom/risd_base_theme/dist/fonts/RISD_Serif_Complete-Light.woff2') format("woff2");
+}
+
+@font-face {
+    font-family: "RISD Serif Complete";
+    font-style: normal;
+    font-weight: 400;
+    font-display: fallback;
+    src: url('http://www.risd.edu/themes/custom/risd_base_theme/dist/fonts/RISD_Serif_Complete_Variable.woff2') format("woff2");
+}
+
+@font-face {
+    font-family: "RISD Serif Complete";
+    font-style: italic;
+    src: url('http://www.risd.edu/themes/custom/risd_base_theme/dist/fonts/RISD_Serif_Complete-Light_Italic.woff2') format("woff2");
+}
+
+body {
+    font-family: 'RISD Sans', Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: normal;
+    font-weight: normal;
+    color: #333;
+    margin-top: 0px;
+    text-align: left;
+}
+
+.minHeight {
+    width: 100%;
+}
+
+.pageContentInner {
+    padding: 2em;
+    overflow: auto;
+}
+
+td {
+    font-family: 'RISD Sans', Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: normal;
+}
+
+th {
+    font-family: 'RISD Sans', Arial, Helvetica, sans-serif;
+    letter-spacing: 1px;
+    padding: 5px;
+}
+
+.patFuncTitleMain {
+    font-weight: normal;
+    font-family: 'RISD Serif Complete', Georgia, 'Times New Roman', serif;
+}
+
+
+a {
+    color:#333;
+    text-decoration: underline solid var(--risd-blue); 
+    text-underline-offset: 2px;
+
+}
+
+a:hover {
+    color: var(--risd-blue); 
+}
+
+.toplinks li {
+    list-style-type: none;
+}
+
+
+/* HEADER */
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 1em;
+    overflow: auto;
+}
+
+header h1 {
+    font-family: 'RISD Serif Complete', Georgia, 'Times New Roman', serif;
+    font-weight: 100;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+header h1 a:link, header h1 a:visited {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+header a:link, header a:visited {
+    color: #f3f3f5;
+    text-decoration-color: white;
+}
+
+header h1 span {
+    text-transform: none;
+    letter-spacing: .5px;
+    font-size: 14px;
+}
+
+legend {
+    font-size: 1em;
+}
+
+#accessibleForm fieldset {
+    border: 0;
+}
+
+
+.navigationRow select, .navigationrow option {
+    position: static;
+    margin-top: 10px;
+}
+
+
+
+.bibSearch, .bibPager {
+    padding: 0 2em;
+}
+
+.bibSearchHistory, .resourceHistory {
+    position: static;
+    margin: 20px 0;
+}
+
+.botLinksList {
+    display: none;
+}
+
+.bibSearch form {
+    margin: 30px;
+}
+
+.availLimMessage {
+    font-size: 12px;
+    line-height: 40px;
+}
+
+.browsePager {
+    font-size: 1em;
+    font-weight: normal;
+    padding: 20px 0 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.browsePager a {
+    padding: 5px;
+}
+
+.form3Part, .form3PartBelow {
+    background: none;
+}
+
+.formRight {
+    text-align: left;
+}
+
+#accessibleForm {
+    font-family: inherit;
+}
+
+
+/*Dropdown menus*/
+
+#menu {
+    border-bottom: 1px solid #333;
+}
+
+.navbar-nav>li>a {
+    text-transform: uppercase;
+    text-decoration: none !important;
+    letter-spacing: 1px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #333;
+    text-align: left;
+}
+
+.nav li a {
+    color: #333333;
+}
+
+.nav>li>a:focus, 
+.nav>li>a:hover {
+    background-color: transparent;
+    color: var(--risd-blue); 
+}
+
+.navbar-toggle {
+    position: relative;
+    float: right;
+    padding: 9px 10px;
+    margin-top: 12px;
+    margin-bottom: 8px;
+    background-image: none;
+    border: 1px solid #333333;
+    border-radius: 4px;
+}
+
+.navbar-toggle:focus {
+    outline: 0;
+}
+
+.navbar-toggle .icon-bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 1px;
+    background: #333333;
+}
+
+.navbar-toggle .icon-bar+.icon-bar {
+    margin-top: 4px;
+}
+
+.signin {
+    float: right;
+    margin-top: -1.2em;
+}
+
+
+/*Search Tools*/
+
+div.searchNav {
+    background: none;
+    float: right;
+    padding: 1em 2em;
+    border-top: 0px;
+}
+
+.navigationRow {
+    float: left;
+    padding: 1em 2em;
+}
+
+.navigationRow+div{
+	clear: both;
+}
+
+.navigationRowRecord {
+    padding-left: 2em;
+}
+
+/* remove underlining from certain links that have icons or otherwise don't need*/
+
+.navigationRowRecord a, .bibDisplayPermLink a {
+    text-decoration: none !important;
+}
+
+span.buttonText {
+    padding-right: 1em
+}
+
+div.navigationRow select {
+    margin-top: 0;
+}
+
+.clear {
+    clear: both;
+}
+
+.buttonSpriteDiv, btn.button {
+    display: inline-block;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 5px 16px;
+    background: #f4f4f4;
+    border-radius: 5px;
+    margin-bottom: 5px;
+	border: 1px solid #ccc;
+}
+
+.buttonSpriteDiv:hover{
+	background: #bcdbe6;
+}
+
+.button a {
+    color: #333333;
+}
+
+btn.button:hover {
+    color: #fff;
+    background: var(--risd-blue);
+	cursor: pointer;
+}
+
+
+/* main Search header*/
+
+.browseSearchtool {
+    border: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding: 2em 0 0 0;
+    border-top: 1px solid #ccc;
+}
+
+
+/*Add marked*/
+
+.browseSaveJump {
+    padding: 1em 2em;
+}
+
+.browseSaveJump span {
+    padding-right: .5em;
+}
+
+
+span.button img {
+/*     display: none; */
+    padding-right: 5px;
+}
+
+
+a span.buttonText {
+    color: #333;
+    vertical-align: middle;
+}
+
+a span.buttonText:hover {
+    color: var(--risd-blue);
+}
+
+/*keywords*/
+
+.browseHeaderData {
+    padding-left: 2em;
+    text-align: left;
+    font-weight: normal;
+    letter-spacing: 1px;
+    padding: 1em 0 1em 2em;
+}
+
+
+/*More searches*/
+
+.ico {
+    border: 0;
+    background: #ffffff;
+    font-size: 1.2em;
+}
+
+.ico:hover {
+    color: #B9B9B9;
+}
+
+
+/*Listings*/
+
+.browseSuperEntry {
+    border-top: 2px solid #ccc;
+    border-bottom: 2px solid #ccc;
+}
+
+.browseSuperEntry td {
+    padding: 1em 0 1em 25px;
+    font-style: italic;
+}
+
+.browseSuperEntry img {
+    display: none;
+}
+
+h1.browseSuperEntryTitle {
+    display: inline;
+    font-size: 1em;
+}
+
+.bibItems {
+    border: 0;
+}
+
+.briefcitRow {
+    text-align: left;
+    padding-top: 20px;
+}
+
+.bibDisplayContentMain, .resourceDisplayContentMain {
+    text-align: left;
+}
+
+.bibVol td {
+    padding-right: 10px;
+}
+
+.briefcitActions {
+    text-align: left;
+}
+
+.briefcitCell {
+    background: #FFFFFF;
+    border-bottom: 1px solid #ECECEC;
+    font-size: .9187em;
+}
+
+.briefcitClear {
+    clear: both;
+}
+
+.briefcitDetail, .briefcitAuthDetail {
+    display: inline;
+    float: left;
+    padding: 0px 0 0px 3px;
+    width: 85%;
+    max-width: 750px;
+}
+
+.briefcitAuthDetail {
+    margin-bottom: 12px;
+}
+
+.briefcitDetailMain {
+    float: right;
+    width: 100%
+}
+
+.briefcitEntryNum {
+    color: #888888;
+    float: right;
+    font-size: .7em;
+    padding-left: 5px;
+}
+
+.briefcitRatings {
+    padding-bottom: 1em;
+}
+
+.briefcitLeft, .briefcitResourceLeft {
+    display: inline;
+    float: left;
+    margin-bottom: 30px;
+    padding: 0;
+    text-align: left;
+    width: 8%;
+}
+
+.briefcitResourceLeft {
+    margin-bottom: 20px;
+}
+
+.briefcitItems {
+    clear: both;
+    width: 100%;
+}
+
+.briefcitItems td {
+    border-top: 1px solid #B9B9B9;
+    padding-top: .5em;
+}
+
+.briefcitItems th {
+    color: #888888;
+    padding-bottom: .5em;
+    padding-left: 3px;
+    font-weight: normal;
+    letter-spacing: 1.5px;
+    font-size: .8em;
+    text-align: left;
+}
+
+.briefcitMark {
+    float: right;
+}
+
+tr.browseEntry {
+    margin-bottom: 3px;
+}
+
+.briefcitMedia, .bibMedia, .briefcitResourceMedia, .briefcitProgramMedia, td.browseEntryMedia, td.browseSubEntryMedia {
+    color: #878787;
+    font-size: .7em;
+    line-height: .95em;
+    margin-top: 3em;
+    overflow: hidden;
+    width: 60px;
+    text-align: center;
+}
+
+.briefcitMedia img,
+.bibMedia img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.briefcitResourceMedia, .briefcitProgramMedia {
+    margin-top: 3em;
+}
+
+.briefcitMediaEnd {
+    display: none;
+}
+
+.briefcitJacket {
+    float: left;
+    /*margin:5px 15px; */
+    width: 3%;
+    display: inline;
+}
+
+.briefcitStatus {
+    font-weight: bold;
+}
+
+.briefcitRatings h2 {
+    display: none;
+}
+
+.briefcitResource {
+    width: 400px;
+}
+
+.briefcitRow {
+    padding: 2em 1em 2.5em 5%;
+    width: 100%;
+}
+
+h2.briefcitTitle {
+/*    font-size: 1.3em; */
+    line-height: 1.5;
+    margin-top: 0;
+    margin-bottom: -1em;
+}
+
+.briefcitTitle a {
+    font-weight: 100;
+    font-size: 1em;
+    color: #333;
+    text-decoration: none;
+}
+
+.briefcitTitle a:hover {
+    text-decoration: underline;
+}
+
+h1.bibDisplayTitle table{
+	margin-bottom:0;
+}
+
+h1.bibDisplayTitle td.bibInfoData{
+	padding-bottom: 0;
+}
+
+h1.bibDisplayTitle td.bibInfoLabel{
+	padding-top: 5px;
+}
+
+h1.bibDisplayTitle td strong {
+    font-size: 22px;
+    line-height: 1.5;
+    font-weight: 100;
+    font-family: 'RISD Serif Complete', Georgia, 'Times New Roman', serif;
+}
+
+/**** table for links and holdings ***/
+.bibDisplayUrls table {
+    border: 0px;
+    background-color: var(--off-white);
+}
+
+table.bibHoldings {
+    border: 0px;
+    background-color: var(--off-white);
+}
+
+.holdingsDivider {
+    border: 1px solid var(--mid-gray);
+    margin: 3px;
+}
+
+/*highlights*/
+
+td.odd {
+    background: var(--off-white);
+}
+
+td.highlight {
+    background: #fdfaeb;
+}
+
+
+/*listing detail view*/
+
+table.bibDetail {
+    margin-bottom: 1em;
+}
+
+td.bibInfoData {
+    padding-bottom: 1em;
+}
+
+.bibPager, .resourcePager, .recordPager {
+    font-size: .9em;
+}
+
+.bibPager, .resourcePager, .recordPager {
+    text-align: right;
+}
+
+.bibDisplayJacket {
+    float: left;
+    margin: 0 0 1em 5%;
+    display: inline;
+    width: 10%;
+}
+
+.bibDisplayContentMain, .resourceDisplayContentMain {
+    float: left;
+    width: 60%;
+    margin-left: 1.5em;
+    display: inline;
+}
+
+.bibInfoLabel, .resourceInfoLabel {
+    font-size: 12px;
+    width: 20%;
+    font-weight: normal;
+    color: #888;
+    padding-right: .7em;
+    text-align: right;
+    vertical-align: top;
+    font-style: normal;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.browseSearchtool, .bibSearch {
+    text-align: center;
+	padding-bottom: 1em;
+	border-bottom: 1px solid #ccc;
+	margin-bottom:1em;
+}
+
+h1.accessibleAddInfo {
+    display: none;
+}
+
+.mainMenuContent {
+    text-align: center;
+}
+
+
+input {
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+h1, h2 {
+    font-family: 'RISD Serif Complete', Georgia, 'Times New Roman', serif;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+.h2, h2 {
+    font-size: 18px;
+}
+
+.formRight, .formLeft {
+    float: left;
+    width: 45%;
+}
+
+.advancedSearch {
+    margin-top: 1em;
+}
+
+.formLeft.advancedSearch table td, .formRight table td {
+    min-width: 150px;
+}
+
+.advancedSearch select {
+    width: 300px;
+}
+
+.formEntryArea {
+    margin-bottom: 1em;
+}
+
+.tipsTable th {
+    letter-spacing: 0;
+    vertical-align: top;
+	padding-right: 5px;
+}
+
+.tipsTable td {
+    padding-bottom: 1em;
+}
+
+ul#topLinksList {
+    list-style-type: none;
+    margin: 1em 0;
+}
+
+.loggedInMessage {
+    padding-left: 2em;
+    color: var(--green);
+}
+
+.formLogin label{
+	display: block;
+	padding-left: 0;
+}
+
+label {
+	padding-left: 1em;
+}
+
+.pat {
+	padding: 0 2em;
+}
+
+#accessibleForm input{
+	width: 300px;
+}
+
+#accessibleForm input[type=checkbox]{
+	width: auto;
+}
+
+.button:hover{
+    cursor: pointer;
+}
+
+.bibItemsHeader {
+	text-align:left;
+}
+
+.bibItemsHeader th{
+	text-align:left;
+	padding-bottom: 5px;
+	border-bottom: 1px solid #ccc;
+}
+
+.bibItemsEntry td{
+	text-align:left;
+	padding-top: 5px;
+	padding-bottom: 2em;
+	border-bottom: 1px dashed #ccc;
+}
+
+.bibDisplayItemsMain{
+	margin-bottom:1em;
+}
+
+@media screen and (max-width: 1200px){
+	.formLeft, .formRight{
+		width: 100%;
+	}
+
+}
+
+@media (max-width: 940px) {
+    .navbar-header {
+        float: none;
+    }
+    .navbar-toggle {
+        display: block;
+    }
+    .navbar-collapse {
+        border-top: 1px solid transparent;
+        box-shadow: inset 0 1px 0 rgba(255,255,255,0.1);
+    }
+    .navbar-collapse.collapse {
+        display: none!important;
+    }
+    .navbar-nav {
+        float: none!important;
+        margin: 7.5px -15px;
+    }
+    .navbar-nav>li {
+        float: none;
+    }
+    .navbar-nav>li>a {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+}
+
+@media screen and (max-width: 960px) {
+    header h1 {
+        line-height: 1.5;
+    }
+    .signin {
+        display: block;
+        width: 100%;
+        margin: 1em 0 0 0;
+    }
+   label[for=searchscope] {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .mainSearch .form1Part, .mainMenuContent {
+        width: 100%;
+    }
+	
+  label{
+	display: block;
+	margin-top: 2em;
+  }
+}
+
+@media print {
+    a[href]:after {
+        content: "" !important;
+    }
+}
+
+.centerLogin {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#loginTable {
+    width: 80%;
+    float: center;
+}
+
+.loginCell {
+    text-align:center;
+    padding-left: 3em;
+    padding-right: 3em;
+    padding-top: 3em;
+}
+
+.loginCell2 {
+    text-align:center;
+    padding-left: 3em;
+    padding-right: 3em;
+    padding-top: 3em;
+    border-left: 3px solid black;
+}
